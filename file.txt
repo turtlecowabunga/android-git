@@ -1,3 +1,4 @@
 Hi!
 Sas
 Third line in master
+Third line in my_second_branch
